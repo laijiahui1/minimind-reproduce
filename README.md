@@ -109,7 +109,7 @@ python -u trainer/train_agent.py --use_compile 1 --batched_rollout 1 --no_tool_p
 
 训练产出的权重（每个 ~131MB，共 6 个）在 HuggingFace：
 
-> 📦 https://huggingface.co/laijiahui1/minimind-reproduce
+> 📦 https://huggingface.co/Tim123321/minimind-reproduce
 
 | 权重 | 说明 |
 |---|---|
